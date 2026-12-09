@@ -14,7 +14,7 @@ services:
     image: ghcr.io/world-meteorological-organization/wis2box-api:1.2.0
 
   minio:
-    image: ghcr.io/world-meteorological-organization/wis2box-minio:1.3.0
+    image: ghcr.io/world-meteorological-organization/wis2box-minio:latest
 
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:8.6.2
